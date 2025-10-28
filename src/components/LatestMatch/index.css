@@ -1,0 +1,32 @@
+/* Write your CSS here */
+.latest-match-container {
+  background-color: #0f172a;
+  border-radius: 8px;
+  padding: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.team-Name {
+  font-size: 22px;
+  color: #ffffff;
+}
+.text {
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 0px;
+}
+
+.innings-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.competing-team-logo {
+  width: 230px;
+  height: 250px;
+}
